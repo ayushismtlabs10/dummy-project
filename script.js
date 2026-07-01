@@ -7,7 +7,8 @@ function showMessage() {
             toast.classList.remove('show');
         }, 3000);
     }
-    
+
+
     // Trigger standard browser alert after a small delay
     setTimeout(() => {
         alert("Dummy project is working!");
